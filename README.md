@@ -45,6 +45,23 @@ A Flask-based web application that evaluates password strength and helps users g
 - Building security-focused applications
 - Exploring ethical hacking and penetration testing
 
+- ---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=alizahzahid&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alizahzahid&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+---
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=alizahzahid&theme=tokyonight&hide_border=true" />
+</p>
+
 ---
 
 ## 📫 Connect With Me
