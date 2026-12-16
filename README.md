@@ -1,16 +1,57 @@
-## Hi there 👋
 
-<!--
-**alizahzahid/alizahzahid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Alizah Zahid 👋
 
-Here are some ideas to get you started:
+### Cybersecurity Student | Python Developer | Aspiring Security Professional
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a cybersecurity student interested in application security, network security, and secure software development.
+
+I enjoy learning by building practical projects, exploring security concepts, and improving my programming skills.
+
+---
+
+## 🔐 Areas of Interest
+
+- Application Security
+- Network Security
+- Ethical Hacking
+- Password Security
+- Python Security Automation
+- Secure Software Development
+
+## 🛠️ Technical Skills
+
+- **Languages:** Python, C++, HTML, CSS, JavaScript
+- **Frameworks:** Flask
+- **Tools:** Git, GitHub, VS Code
+- **Currently Learning:** Web Security, Linux, Networking
+
+## 🚀 Featured Projects
+
+### Password Strength Checker
+A Flask-based web application that evaluates password strength and helps users generate stronger passwords.
+
+- Python
+- Flask
+- HTML, CSS, JavaScript
+
+🔗 [View Project](https://github.com/alizahzahid/password-strength-checker)
+
+---
+
+## 📚 Currently Working On
+
+- Improving Python programming skills
+- Learning practical cybersecurity concepts
+- Building security-focused applications
+- Exploring ethical hacking and penetration testing
+
+---
+
+## 📫 Connect With Me
+
+- **GitHub:** [@alizahzahid](https://github.com/alizahzahid)
+- **Email:** alizah.zahid.dev@gmail.com
+
+---
+
+⭐ *Always learning. Always building. Always improving.*
